@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart — ShopEase</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      background: var(--bg-gradient);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cart-container {
+      width: 90%;
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 40px 30px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 0.6s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .cart-container h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: var(--aqua-2);
+      font-size: 2rem;
+      text-shadow: 0 0 10px rgba(0, 229, 255, 0.6);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: var(--white);
+    }
+
+    th, td {
+      padding: 14px;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    th {
+      background: rgba(0, 229, 255, 0.2);
+      color: var(--white);
+      letter-spacing: 1px;
+    }
+
+    tr:hover {
+      background: rgba(255, 255, 255, 0.1);
+      transition: 0.3s;
+    }
+
+    .product-img {
+      width: 60px;
+      height: 60px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    .total-section {
+      margin-top: 25px;
+      text-align: right;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--aqua-1);
+    }
+
+    .checkout-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--aqua-1), var(--blue-2));
+      color: var(--white);
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 20px;
+      box-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      box-shadow: 0 0 30px rgba(0, 229, 255, 0.8);
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      margin-top: auto;
+      padding: 20px;
+      color: var(--white);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">💎 ShopEase</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="product.html">Products</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <section class="cart-container">
+    <h2>Your Shopping Cart</h2>
+    <table id="cart-items">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Item</th>
+          <th>Price</th>
+          <th>Qty</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Items will load dynamically -->
+      </tbody>
+    </table>
+
+    <div class="total-section">
+      Grand Total: ₹<span id="cart-total">0</span>
+    </div>
+
+    <a href="checkout.html" class="checkout-btn">Proceed to Checkout</a>
+  </section>
+
+  <footer>
+    <p>Made with 💙 by <span>ShopEase</span></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
